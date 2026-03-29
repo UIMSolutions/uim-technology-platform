@@ -1,6 +1,7 @@
 module presentation.http.user_controller;
 
 import vibe.http.server;
+import vibe.http.router;
 import vibe.data.json;
 import application.use_cases.manage_users;
 import application.dto;

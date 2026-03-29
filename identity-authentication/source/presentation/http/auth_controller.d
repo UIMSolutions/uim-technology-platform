@@ -1,6 +1,7 @@
 module presentation.http.auth_controller;
 
 import vibe.http.server;
+import vibe.http.router;
 import vibe.data.json;
 import application.use_cases.authenticate_user;
 import application.use_cases.issue_token;
