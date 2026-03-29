@@ -1,5 +1,5 @@
 name "identity-authentication"
-description "Identity Authentication Service — SAP IAS-inspired, Clean/Hexagonal Architecture"
+description "Identity Authentication Service - SAP IAS-inspired, Clean/Hexagonal Architecture"
 authors "UIM"
 license "proprietary"
 
