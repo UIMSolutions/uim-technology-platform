@@ -3,8 +3,7 @@ module domain.entities.session;
 import domain.types;
 
 /// Authenticated session.
-struct Session
-{
+struct Session {
     SessionId id;
     UserId userId;
     TenantId tenantId;

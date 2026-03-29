@@ -3,8 +3,7 @@ module domain.entities.tenant;
 import domain.types;
 
 /// Tenant represents an isolated identity namespace.
-struct Tenant
-{
+struct Tenant {
     TenantId id;
     string name;
     string subdomain;
